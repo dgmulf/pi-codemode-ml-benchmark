@@ -1,0 +1,10 @@
+{"C": 0.1, "gamma": 0.01, "correct": 241, "n_val": 360, "accuracy": 0.6694444444444444}
+{"C": 0.1, "gamma": 0.1, "correct": 346, "n_val": 360, "accuracy": 0.9611111111111111}
+{"C": 0.1, "gamma": 1, "correct": 241, "n_val": 360, "accuracy": 0.6694444444444444}
+{"C": 1, "gamma": 0.01, "correct": 344, "n_val": 360, "accuracy": 0.9555555555555556}
+{"C": 1, "gamma": 0.1, "correct": 357, "n_val": 360, "accuracy": 0.9916666666666667}
+{"C": 1, "gamma": 1, "correct": 351, "n_val": 360, "accuracy": 0.975}
+{"C": 10, "gamma": 0.01, "correct": 355, "n_val": 360, "accuracy": 0.9861111111111112}
+{"C": 10, "gamma": 0.1, "correct": 358, "n_val": 360, "accuracy": 0.9944444444444445}
+{"C": 10, "gamma": 1, "correct": 351, "n_val": 360, "accuracy": 0.975}
+{"best": {"C": 10, "gamma": 0.1, "correct": 358, "n_val": 360, "accuracy": 0.9944444444444445}}
